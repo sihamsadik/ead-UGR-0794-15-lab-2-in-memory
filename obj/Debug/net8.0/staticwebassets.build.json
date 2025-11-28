@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8rmyI4UWYWHEUqcngEyPdy+yYi6TfAKGG2x+6pZWMsk=",
+  "Source": "PizzaStore.InMemory",
+  "BasePath": "_content/PizzaStore.InMemory",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

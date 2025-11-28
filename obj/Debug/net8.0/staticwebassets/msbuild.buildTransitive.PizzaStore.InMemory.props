@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/PizzaStore.InMemory.props" />
+</Project>
